@@ -34,6 +34,7 @@ PUBTYPE_ORDER = [
     ("journal", "Journal Articles"),
     ("conference", "Conference Papers"),
     ("workshop_or_abstract", "Workshop Papers \\& Extended Abstracts"),
+    ("tutorial", "Tutorials"),
     ("preprint", "Preprints \\& Under Review"),  # non-peer-reviewed, listed last
 ]
 

@@ -1,17 +1,18 @@
 // Sort the publications list either by year (default) or by paper type.
 // - "By year" view: years descending; within each year sorted by type
-//   (journal, conference, preprint, workshop papers / extended abstracts).
+//   (journal, conference, preprint, tutorial, workshop papers / extended abstracts).
 // - "By type" view: types in the same order; within each type sorted by year.
 document.addEventListener("DOMContentLoaded", function () {
   const container = document.querySelector(".publications");
   const toggle = document.getElementById("pub-sort-toggle");
   if (!container || !toggle) return;
 
-  const TYPE_ORDER = ["journal", "conference", "preprint", "workshop_or_abstract"];
+  const TYPE_ORDER = ["journal", "conference", "preprint", "tutorial", "workshop_or_abstract"];
   const TYPE_LABELS = {
     journal: "Journal papers",
     conference: "Conference papers",
     preprint: "Preprints",
+    tutorial: "Tutorials",
     workshop_or_abstract: "Workshop papers and extended abstracts",
     other: "Other",
   };

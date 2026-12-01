@@ -11,7 +11,7 @@ nav_order: 3
     <span class="pub-type-badge journal">Journal papers</span>,
     <span class="pub-type-badge conference">conference papers</span>,
     and <span class="pub-type-badge other">others</span>
-    (e.g., workshop papers or extended abstracts).
+    (e.g., workshop papers, extended abstracts, or tutorials).
     For citations and other metrics see
     <a href="https://scholar.google.com/citations?user=4Yp4lRwAAAAJ&hl=en">my Google Scholar page</a>.
   </div>
