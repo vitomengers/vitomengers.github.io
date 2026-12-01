@@ -137,11 +137,19 @@ ninja.data = [{
           section: "News",},{id: "news-presented-two-papers-at-sab26-applying-aicon-beyond-robotics-without-hand-written-behavior-rules-or-planning-it-produces-the-collective-motion-of-animal-groups-and-predicts-where-human-planning-breaks-down-in-a-clinical-test",
           title: 'Presented two papers at SAB26 applying AICON beyond robotics: without hand-written behavior rules...',
           description: "",
+          section: "News",},{id: "news-our-tutorial-behavior-generation-for-the-real-world-a-tutorial-on-aicon-is-now-available-on-arxiv-together-with-an-open-source-implementation",
+          title: 'Our tutorial Behavior Generation for the Real World: A Tutorial on AICON is...',
+          description: "",
           section: "News",},{id: "outreach-participation-in-i-m-a-scientist-get-me-out-of-here",
           title: 'Participation in “I’m a Scientist – Get Me Out of Here!”',
           description: "Participation in a nationwide dialogue initiative connecting school students directly with researchers",
           section: "Outreach",handler: () => {
               window.location.href = "/outreach/22_im_a_scientist/";
+            },},{id: "outreach-robot-demos-at-the-long-night-of-the-sciences",
+          title: 'Robot Demos at the Long Night of the Sciences',
+          description: "Lab demonstrations by the Robotics and Biology Laboratory at TU Berlin&#39;s &quot;Lange Nacht der Wissenschaften&quot;",
+          section: "Outreach",handler: () => {
+              window.location.href = "/outreach/22_lange_nacht/";
             },},{id: "outreach-girl-39-s-day-at-science-of-intelligence",
           title: 'Girl&amp;#39;s Day at Science of Intelligence',
           description: "Full-day event to inspire German school girls to pursue a career in science",
